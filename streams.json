@@ -1,17 +1,17 @@
 [
   {
     "id": "match-1",
-    "title": "23 Dec 26 17:00 | V-League 2026/27: M Wooricard vs KEPCO",
-    "url": "https://livecdn.euw1-0008.jwplive.com/live/sites/fM9jRrkn/media/t9DBI6JH/live.isml/.m3u8",
+    "title": "V-League 2026/27: M Wooricard vs KEPCO",
+    "url": "https://ex-nlive-streaming.navercdn.com/chzzk/lip2_kr/cflexnmss2u0005/rk6po6c6n62l44u7kzkhpspyk7m2r7okukxw/hls_playlist.m3u8?hdnts=st=1798019154~exp=1798080364~acl=*/rk6po6c6n62l44u7kzkhpspyk7m2r7okukxw/*~hmac=e10cda813ee733b943bb4d91448a79ecc1466abc6120bf8a40aa1ddf420ec4cf",
     "poster": "https://now.dmpcdn.com/livetv/2026/12/17/10166fe0-f9ec-11f1-8a10-7d324d41ede9_webp_original.webp",
-    "category": "UPCOMING"
+    "category": "LIVE"
   },
   {
     "id": "match-2",
-    "title": "23 Dec 26 17:00 | V-League 2026/27: W Hyundai Hillstate vs IBK Altos",
-    "url": "https://livecdn.euw1-0008.jwplive.com/live/sites/fM9jRrkn/media/Se3is67y/live.isml/.m3u8",
+    "title": "V-League 2026/27: W Hyundai Hillstate vs IBK Altos",
+    "url": "https://ex-nlive-streaming.navercdn.com/chzzk/lip2_kr/cflexnmss4u0002/vriv5mo0rizg5a3jq0zza8lgt7m2qtxggiwe/hls_playlist.m3u8?hdnts=st=1798019174~exp=1798080384~acl=*/vriv5mo0rizg5a3jq0zza8lgt7m2qtxggiwe/*~hmac=3acb3b27e5b28d543bc8d39109a3947d7716be228a1eb0bab4334f543bc7bf6a",
     "poster": "https://now.dmpcdn.com/livetv/2026/12/17/3c112270-f9ec-11f1-8a10-7d324d41ede9_webp_original.webp",
-    "category": "UPCOMING"
+    "category": "LIVE"
   },
   {
     "id": "match-3",
