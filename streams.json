@@ -1,27 +1,11 @@
 [
   {
-    "id": "match-3",
-    "title": "V-League 2026/27: W HK Pink Spiders vs SOOP",
-    "startTime": "",
-    "url": "https://ex-nlive-slitvod-streaming.navercdn.com/chzzk/kr/live_rewind/c/live_rewind_kr/ycc80apzzbfnwcmd4vl7mxn2cntytv/vod_playlist.m3u8?hdnts=st=1798115744~exp=1798176954~acl=*/live_rewind_kr/ycc80apzzbfnwcmd4vl7mxn2cntytv/*~hmac=9114aa10bcd1ec967e0bd42eb34999720c5212df942c2120d2610617f2080d5c",
-    "poster": "https://now.dmpcdn.com/livetv/2026/12/17/49616100-f9ed-11f1-8a10-7d324d41ede9_webp_original.webp",
-    "category": "REPLAY"
-  },
-  {
-    "id": "match-4",
-    "title": "V-League 2026/27: M KB Stars vs Samsung Bluefangs",
-    "startTime": "",
-    "url": "https://ex-nlive-slitvod-streaming.navercdn.com/chzzk/kr/live_rewind/c/live_rewind_kr/wsftmialbfjwtqkvvtyi9nm3uxz23t/vod_playlist.m3u8?hdnts=st=1798115872~exp=1798177082~acl=*/live_rewind_kr/wsftmialbfjwtqkvvtyi9nm3uxz23t/*~hmac=ed3c727a566ec7c8aada009065c6beaef70a7d1de70c1b4a2b9890fe5608261e",
-    "poster": "https://now.dmpcdn.com/livetv/2026/12/17/180f3050-f9ed-11f1-8a10-7d324d41ede9_webp_original.webp",
-    "category": "REPLAY"
-  },
-  {
     "id": "match-5",
     "title": "V-League 2026/27: M OK Savingsbank vs Korean Air",
-    "startTime": "2026-12-25 12:00",
-    "url": "https://livecdn.euw1-0008.jwplive.com/live/sites/fM9jRrkn/media/t9DBI6JH/live.isml/.m3u8",
+    "startTime": "",
+    "url": "https://ex-nlive-streaming.navercdn.com/chzzk/lip2_kr/cflexnmss2u0179/bh8wru0bz9g6mltw7ermjsf4oiabtbns6e35/hls_playlist.m3u8?hdnts=st=1798174216~exp=1798235426~acl=*/bh8wru0bz9g6mltw7ermjsf4oiabtbns6e35/*~hmac=eb43f00c738e11cae7247d2afe0ec02f5bca66c5090add06c6f5f83c823a8c13",
     "poster": "https://now.dmpcdn.com/livetv/2026/12/17/99b19230-fa13-11f1-8a10-7d324d41ede9_webp_original.webp",
-    "category": "UPCOMING"
+    "category": "LIVE"
   },
   {
     "id": "match-6",
